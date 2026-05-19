@@ -1,0 +1,25 @@
+
+# Environment variables
+.env
+*.env
+
+# Data volumes 
+prometheus_data/
+grafana_data/
+loki_data/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Secrets
+secrets/
+*.key
+*.pem
